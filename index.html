@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmad Wahbe · Mídia kit 2027</title>
+<meta name="description" content="Ahmad Wahbe, DJ de Progressive House e Melodic Techno em São Paulo. Sets, vídeos, fotos em alta e contato para booking.">
+<meta name="theme-color" content="#c832dc">
+<meta property="og:title" content="Ahmad Wahbe · Mídia kit 2027">
+<meta property="og:description" content="Progressive House, Melodic Techno e Organic House. São Paulo.">
+<meta property="og:image" content="https://midiakit-ahmad-wahbe.vercel.app/assets/og.jpg">
+<meta property="og:url" content="https://midiakit-ahmad-wahbe.vercel.app/">
+<link rel="canonical" href="https://midiakit-ahmad-wahbe.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/v5/hero.webp">
+<link rel="stylesheet" href="estilo.css?v=63">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<div id="abre" aria-hidden="true"><canvas></canvas></div>
+
+<header class="topo">
+  <a href="#inicio" class="topo-w" aria-label="Ahmad Wahbe, voltar ao início"><span data-w></span></a>
+  <nav aria-label="Seções"><a href="#bio">Bio</a><a href="#sets">Sets</a><a href="#videos">Vídeos</a><a href="#palcos">Palcos</a><a href="#fotos">Fotos</a><a href="#redes">Redes</a></nav>
+  <a class="topo-b" href="#booking">Booking</a>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="fundo brilho" aria-hidden="true"><div class="tela-f"><i class="clarao"></i><canvas data-forma="contorno" data-cor="255,214,252"></canvas></div></div>
+  <h1 class="so-leitor">Ahmad Wahbe</h1>
+  <div class="nome-a" data-logo="ahmad" aria-hidden="true"></div>
+  <img class="hero-foto" src="assets/v5/hero.webp" alt="Ahmad Wahbe de óculos escuros e jaqueta de couro, sob luz magenta" width="2136" height="2036" fetchpriority="high">
+  <p class="hero-e">Progressive House<br>Melodic Techno</p>
+  <p class="hero-d">Mídia kit<br>2027</p>
+  <div class="nome-b" data-logo="wahbe" aria-hidden="true"></div>
+</section>
+
+<section id="bio" class="bio claro">
+  <div class="fundo branco" aria-hidden="true"><div class="tela-f"><canvas data-forma="contorno" data-cor="164,44,196"></canvas></div></div>
+  <div class="bio-f jan"><img src="assets/v3/f09.webp" alt="Ahmad Wahbe de óculos escuros e jaqueta de couro, sob luz magenta" width="1068" height="1600"></div>
+  <div class="bio-t">
+    <h2 class="t">Bio</h2>
+    <div id="release" class="release">
+      <p>Ahmad Wahbe começou sua carreira como DJ em 2021. Descobriu a paixão pela música eletrônica no final dos anos 90 e, desde então, sempre teve o desejo de aprender a tocar.</p>
+      <p>Após realizar o curso de DJ profissional no Studio Leo Casagrande, tocou em alguns eventos corporativos e privados. Em busca de mais conhecimento, decidiu dar mais um passo em sua carreira para aprimorar suas técnicas: em 2023, finalizou o curso extensivo de produção musical na renomada escola DJ Ban, em São Paulo, onde reside desde 2007.</p>
+      <p>Com a frase “Music is the answer” tatuada em seu braço, passa essa mesma mensagem em seus sets envolventes, melódicos e com bastante groove: a música é a resposta para tudo. Seus sets vão do Melodic Techno ao Progressive House e, em breve, chegam as tracks autorais na sonoridade techno melódico.</p>
+    </div>
+    <div class="acoes"><button class="botao vaz so-cel" id="ver-mais" type="button" aria-expanded="false" aria-controls="release">Ver mais</button><button class="botao" id="copiar" type="button">Copiar release</button></div>
+  </div>
+</section>
+
+<section id="frase" class="frase neg">
+  <div class="preso">
+    <p class="so-leitor">Music is the answer</p>
+    <div class="tiras" id="tiras" aria-hidden="true"><div class="tira"><img src="assets/v5/g02.webp" alt=""><p class="dif"><b>Music</b><b>is the</b><b>answer</b></p></div></div>
+  </div>
+</section>
+
+<section id="sets" class="sets claro">
+  <div class="fundo branco" aria-hidden="true"><div class="tela-f"><canvas data-forma="contorno" data-cor="164,44,196"></canvas></div></div>
+  <div class="preso">
+    <div class="sets-t"><h2 class="t">Sets gravados</h2><button class="agora" id="agora" type="button"><img id="agora-foto" alt=""><span><u>Ouvir agora</u><b id="agora-nome"></b></span><i class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></i></button></div>
+    <div class="trilho" id="trilho"></div>
+    <div class="regua" id="regua" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section id="videos" class="videos tinta">
+  <div class="fundo magenta" aria-hidden="true"><div class="tela-f"></div></div>
+  <h2 class="t onda">Vídeos</h2>
+  <div class="sanfona" id="sanfona">
+    <article class="painel on">
+      <video src="assets/v3/ban25.mp4" poster="assets/v3/ban25.jpg" muted loop playsinline preload="none"></video>
+      <button class="painel-b" type="button" aria-expanded="true"><span>DJ Ban</span><small>Out 2025</small></button>
+      <div class="painel-t"><h3>DJ Ban</h3><p>Progressive House<br>Outubro de 2025, 54 min</p><button class="botao" type="button" data-yt="I7HmFjX2N0A" data-nome="DJ Ban, out 2025">Assistir ao set</button></div>
+    </article>
+    <article class="painel">
+      <video src="assets/v3/ban24.mp4" poster="assets/v3/ban24.jpg" muted loop playsinline preload="none"></video>
+      <button class="painel-b" type="button" aria-expanded="false"><span>DJ Ban</span><small>Abr 2024</small></button>
+      <div class="painel-t"><h3>DJ Ban</h3><p>Progressive House, Melodic Techno<br>Abril de 2024, 56 min</p><button class="botao" type="button" data-yt="DmJ1sQZ3q0E" data-nome="DJ Ban, abr 2024">Assistir ao set</button></div>
+    </article>
+  </div>
+</section>
+
+<section id="palcos" class="palcos neg">
+  <div class="preso">
+    <div class="giro-f" id="giro-f" aria-hidden="true"></div>
+    <h2 class="dif">Onde já tocou</h2>
+    <div class="giro dif" id="giro"></div>
+    <div class="giro-i dif" id="giro-i"></div>
+  </div>
+</section>
+
+<section id="fotos" class="fotos claro">
+  <div class="leva neg" id="leva"><div class="preso">
+    <canvas data-forma="contorno" data-cor="120,120,120" aria-hidden="true"></canvas>
+    <figure><img src="assets/v5/r05.webp" alt="Ahmad Wahbe caminhando, em negativo" loading="lazy" width="800" height="1198"></figure>
+    <figure><img src="assets/v5/r19.webp" alt="Ahmad Wahbe de lado, em negativo" loading="lazy" width="800" height="1198"></figure>
+    <figure><img src="assets/v5/r01.webp" alt="Ahmad Wahbe ajustando os óculos, em negativo" loading="lazy" width="800" height="1198"></figure>
+    <figure><img src="assets/v5/r03.webp" alt="Ahmad Wahbe de frente, em negativo" loading="lazy" width="800" height="1198"></figure>
+    <figure><img src="assets/v5/r18.webp" alt="Ahmad Wahbe visto de cima, em negativo" loading="lazy" width="800" height="1198"></figure>
+    <h2 class="dif" id="leva-t">Fotos</h2>
+    <a class="botao press" href="https://drive.google.com/drive/folders/1wJ2LKjb_HCKBw-u46_9jaOxlYbNLT8kX" target="_blank" rel="noopener">Presskit · fotos em alta ↗</a>
+  </div></div>
+</section>
+
+<section id="redes" class="redes tinta">
+  <div class="fundo magenta" aria-hidden="true"><div class="tela-f"><canvas data-forma="contorno" data-cor="120,14,150"></canvas></div></div>
+  <h2 class="t">Siga Ahmad<br>nas redes</h2>
+  <div class="dabliu" id="dabliu">
+    <svg viewBox="-70 -50 2372 1200" aria-hidden="true">
+      <defs>
+        <clipPath id="p0"><path d="M0 0 517 190 734 994 675 1096 299 838Z"/></clipPath>
+        <clipPath id="p1"><path d="M752 994 1116 258 1480 994 1539 1096 1252 1096 1116 748 980 1096 693 1096Z"/></clipPath>
+        <clipPath id="p2"><path d="M2232 0 1715 190 1498 994 1557 1096 1933 838Z"/></clipPath>
+      </defs>
+      <g data-rede="0"><g clip-path="url(#p0)"><image href="assets/v4/n16.webp" x="-212" y="-30" width="1600" height="2400"/></g></g>
+      <g data-rede="1"><g clip-path="url(#p1)"><rect x="600" y="200" width="1000" height="950" fill="#1b0522"/><image href="assets/v5/abre.webp" x="631" y="375" width="1000" height="953"/></g></g>
+      <g data-rede="2"><g clip-path="url(#p2)"><image href="assets/v4/n11.webp" x="956" y="-54" width="1600" height="2400"/></g></g>
+    </svg>
+    <div class="nomes">
+      <a data-rede="0" href="https://www.instagram.com/ahmadwahbemusic/" target="_blank" rel="noopener"><b>Instagram</b><span>@ahmadwahbemusic</span></a>
+      <a data-rede="1" href="https://soundcloud.com/ahmadwmusic" target="_blank" rel="noopener"><b>SoundCloud</b><span>ahmadwmusic</span></a>
+      <a data-rede="2" href="https://www.youtube.com/@ahmadwahbemusic" target="_blank" rel="noopener"><b>YouTube</b><span>@ahmadwahbemusic</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking">
+  <div class="fundo brilho" aria-hidden="true"><div class="tela-f"><i class="clarao"></i><canvas data-forma="contorno" data-cor="255,214,252"></canvas></div></div>
+  <div class="book-t">
+    <h2>Booking</h2>
+    <button id="email" class="email" type="button" title="Copiar e-mail">ahmadwmusic<wbr>@gmail.com</button>
+    <div class="acoes"><a class="botao" href="mailto:ahmadwmusic@gmail.com?subject=Booking%20Ahmad%20Wahbe">Enviar e-mail</a><button class="botao vaz" id="email-copia" type="button">Copiar e-mail</button></div>
+  </div>
+  <footer class="pe">
+    <img class="pe-foto" src="assets/v3/c15.webp" alt="Ahmad Wahbe de óculos escuros e jaqueta de couro" loading="lazy" width="1068" height="1377">
+    <nav class="asas e" aria-label="Seções do site" id="asa-e"></nav>
+    <nav class="asas d" aria-label="Redes e contato" id="asa-d"></nav>
+    <div class="pe-nome"><div class="marca" aria-hidden="true"><div data-logo="ahmad"></div><div data-logo="wahbe"></div></div><p>Progressive House, Melodic Techno<br>Mídia kit 2027</p></div>
+  </footer>
+</section>
+</main>
+
+<dialog id="player" aria-label="Player"><div class="player-t"><span id="player-nome"></span><a id="player-link" target="_blank" rel="noopener">Abrir na plataforma ↗</a><button type="button" id="player-fecha" aria-label="Fechar">×</button></div><div id="player-tela"></div></dialog>
+<div id="aviso" role="status"></div>
+<script src="assets/lenis.min.js"></script>
+<script src="assets/logo.js?v=63"></script>
+<script src="config.js?v=63"></script>
+<script src="abertura.js?v=63"></script>
+<script src="formas.js?v=63"></script>
+<script src="app.js?v=63"></script>
+</body>
+</html>
